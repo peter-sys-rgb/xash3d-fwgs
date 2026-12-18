@@ -52,6 +52,8 @@ class MainActivity : AppCompatActivity() {
 		showPendingCrashReport()
 
 		checkForEngineUpdate()
+		startActivity(Intent(this, XashActivity::class.java).putExtra("gamedir", "cstrike"))
+finish()
 	}
 
 	private fun checkForEngineUpdate() {
