@@ -46,6 +46,8 @@ class LibraryFragment : Fragment(), MenuProvider {
 	) { }
 
 	private fun checkStoragePermissions(): Boolean {
+		return true
+		
 		if (Build.VERSION.SDK_INT >= Build.VERSION_CODES.R) {
 			if (!Environment.isExternalStorageManager()) {
 				MaterialAlertDialogBuilder(requireContext()).apply {
