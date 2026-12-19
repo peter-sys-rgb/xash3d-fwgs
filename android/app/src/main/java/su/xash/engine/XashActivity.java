@@ -233,7 +233,9 @@ public class XashActivity extends SDLActivity {
 		// Not started from the library, use the location from settings
 		String basedir = getIntent().getStringExtra("basedir");
 		if (basedir == null) {
-			basedir = Prefs.getGamePath(this).getAbsolutePath();
+			File gameDir = new File(getExternalFilesDir(null), "game");
+gameDir.mkdirs();
+basedir = gameDir.getAbsolutePath();
 		}
 		nativeSetenv("XASH3D_BASEDIR", basedir);
 
