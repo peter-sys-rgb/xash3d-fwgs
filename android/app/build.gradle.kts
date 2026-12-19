@@ -79,9 +79,12 @@ extensions.configure<ApplicationExtension> {
 	}
 */
 
+
 	packaging {
 		jniLibs {
 			keepDebugSymbols.add("**/*.so")
+			pickFirsts.add("**/libxash.so")
+pickFirsts.add("**/libmenu.so")
 			useLegacyPackaging = true
 		}
 	}
